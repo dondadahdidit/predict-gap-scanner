@@ -1,4 +1,15 @@
 {
- "generated_at": "2026-11-29T01:15:18.835965+00:00",
- "matches": []
+ "generated_at": "2026-11-29T13:22:14.259216+00:00",
+ "matches": [
+  {
+   "similarity": 0.333,
+   "gap": 0.065,
+   "kalshi_title": "Will Jorge Rodr\u00edguez de facto hold head of state of Venezuela at the end of 2026?",
+   "kalshi_price": 0.02,
+   "kalshi_url": "https://kalshi.com/markets/kxvenezdefacto",
+   "polymarket_title": "Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?",
+   "polymarket_price": 0.085,
+   "polymarket_url": "https://polymarket.com/event/will-delcy-rodrguez-be-the-leader-of-venezuela-end-of-2026"
+  }
+ ]
 }
