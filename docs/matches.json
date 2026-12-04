@@ -1,4 +1,35 @@
 {
- "generated_at": "2026-12-04T13:53:43.194236+00:00",
- "matches": []
+ "generated_at": "2026-12-04T23:15:22.951523+00:00",
+ "matches": [
+  {
+   "similarity": 0.412,
+   "gap": 0.245,
+   "kalshi_title": "Will Donald Trump make between 60 and 79 Truth Social posts the week of Nov 29, 2026? \u2014 60-79",
+   "kalshi_price": 0.585,
+   "kalshi_url": "https://kalshi.com/markets/kxtruthsocial",
+   "polymarket_title": "Will Donald Trump post 60-79 Truth Social posts from December 4 to December 11, 2026?",
+   "polymarket_price": 0.34,
+   "polymarket_url": "https://polymarket.com/event/donald-trump-of-truth-social-posts-december-4-december-11-2026-60-79"
+  },
+  {
+   "similarity": 0.6,
+   "gap": 0.22,
+   "kalshi_title": "Will Marco Rubio be out as Secretary of State before May 1, 2027? \u2014 Before May 1, 2027",
+   "kalshi_price": 0.405,
+   "kalshi_url": "https://kalshi.com/markets/kxrubioannounceout",
+   "polymarket_title": "Marco Rubio out as Secretary of State by March 31, 2027?",
+   "polymarket_price": 0.185,
+   "polymarket_url": "https://polymarket.com/event/marco-rubio-out-as-secretary-of-state-by-march-31-2027"
+  },
+  {
+   "similarity": 0.353,
+   "gap": 0.205,
+   "kalshi_title": "Will Donald Trump make below 60 Truth Social posts the week of Nov 29, 2026? \u2014 <60",
+   "kalshi_price": 0.225,
+   "kalshi_url": "https://kalshi.com/markets/kxtruthsocial",
+   "polymarket_title": "Will Donald Trump post 60-79 Truth Social posts from December 1 to December 8, 2026?",
+   "polymarket_price": 0.43,
+   "polymarket_url": "https://polymarket.com/event/donald-trump-of-truth-social-posts-december-1-december-8-2026-60-79"
+  }
+ ]
 }
