@@ -1,35 +1,35 @@
 {
- "generated_at": "2026-12-04T23:15:22.951523+00:00",
+ "generated_at": "2026-12-05T07:42:54.495185+00:00",
  "matches": [
   {
-   "similarity": 0.412,
-   "gap": 0.245,
-   "kalshi_title": "Will Donald Trump make between 60 and 79 Truth Social posts the week of Nov 29, 2026? \u2014 60-79",
-   "kalshi_price": 0.585,
-   "kalshi_url": "https://kalshi.com/markets/kxtruthsocial",
-   "polymarket_title": "Will Donald Trump post 60-79 Truth Social posts from December 4 to December 11, 2026?",
-   "polymarket_price": 0.34,
-   "polymarket_url": "https://polymarket.com/event/donald-trump-of-truth-social-posts-december-4-december-11-2026-60-79"
+   "similarity": 0.333,
+   "gap": 0.355,
+   "kalshi_title": "Will a new government be formed in New Zealand before Jan 15, 2027? \u2014 Before Jan 15, 2027",
+   "kalshi_price": 0.33499999999999996,
+   "kalshi_url": "https://kalshi.com/markets/kxgovformnz",
+   "polymarket_title": "Next Israeli government formed by December 15, 2026?",
+   "polymarket_price": 0.69,
+   "polymarket_url": "https://polymarket.com/event/next-israeli-government-formed-by-december-15-2026"
   },
   {
-   "similarity": 0.6,
-   "gap": 0.22,
-   "kalshi_title": "Will Marco Rubio be out as Secretary of State before May 1, 2027? \u2014 Before May 1, 2027",
-   "kalshi_price": 0.405,
-   "kalshi_url": "https://kalshi.com/markets/kxrubioannounceout",
-   "polymarket_title": "Marco Rubio out as Secretary of State by March 31, 2027?",
-   "polymarket_price": 0.185,
-   "polymarket_url": "https://polymarket.com/event/marco-rubio-out-as-secretary-of-state-by-march-31-2027"
+   "similarity": 0.556,
+   "gap": 0.3175,
+   "kalshi_title": "Will Emmanuel Macron endorse no one in the 2027 French presidential election before Apr 18, 2027? \u2014 No one",
+   "kalshi_price": 0.32,
+   "kalshi_url": "https://kalshi.com/markets/kxmacronendorse27",
+   "polymarket_title": "Will Emmanuel Macron win the 2027 French presidential election?",
+   "polymarket_price": 0.0025,
+   "polymarket_url": "https://polymarket.com/event/will-emmanuel-macron-win-the-2027-french-presidential-election"
   },
   {
-   "similarity": 0.353,
-   "gap": 0.205,
-   "kalshi_title": "Will Donald Trump make below 60 Truth Social posts the week of Nov 29, 2026? \u2014 <60",
-   "kalshi_price": 0.225,
-   "kalshi_url": "https://kalshi.com/markets/kxtruthsocial",
-   "polymarket_title": "Will Donald Trump post 60-79 Truth Social posts from December 1 to December 8, 2026?",
-   "polymarket_price": 0.43,
-   "polymarket_url": "https://polymarket.com/event/donald-trump-of-truth-social-posts-december-1-december-8-2026-60-79"
+   "similarity": 0.5,
+   "gap": 0.2825,
+   "kalshi_title": "Will Emmanuel Macron endorse David Lisnard in the 2027 French presidential election before Apr 18, 2027?",
+   "kalshi_price": 0.029500000000000002,
+   "kalshi_url": "https://kalshi.com/markets/kxmacronendorse27",
+   "polymarket_title": "Will David Lisnard win the 2027 French presidential election?",
+   "polymarket_price": 0.312,
+   "polymarket_url": "https://polymarket.com/event/will-david-lisnard-win-the-2027-french-presidential-election"
   }
  ]
 }
