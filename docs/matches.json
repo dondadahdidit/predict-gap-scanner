@@ -1,35 +1,4 @@
 {
- "generated_at": "2026-12-05T07:42:54.495185+00:00",
- "matches": [
-  {
-   "similarity": 0.333,
-   "gap": 0.355,
-   "kalshi_title": "Will a new government be formed in New Zealand before Jan 15, 2027? \u2014 Before Jan 15, 2027",
-   "kalshi_price": 0.33499999999999996,
-   "kalshi_url": "https://kalshi.com/markets/kxgovformnz",
-   "polymarket_title": "Next Israeli government formed by December 15, 2026?",
-   "polymarket_price": 0.69,
-   "polymarket_url": "https://polymarket.com/event/next-israeli-government-formed-by-december-15-2026"
-  },
-  {
-   "similarity": 0.556,
-   "gap": 0.3175,
-   "kalshi_title": "Will Emmanuel Macron endorse no one in the 2027 French presidential election before Apr 18, 2027? \u2014 No one",
-   "kalshi_price": 0.32,
-   "kalshi_url": "https://kalshi.com/markets/kxmacronendorse27",
-   "polymarket_title": "Will Emmanuel Macron win the 2027 French presidential election?",
-   "polymarket_price": 0.0025,
-   "polymarket_url": "https://polymarket.com/event/will-emmanuel-macron-win-the-2027-french-presidential-election"
-  },
-  {
-   "similarity": 0.5,
-   "gap": 0.2825,
-   "kalshi_title": "Will Emmanuel Macron endorse David Lisnard in the 2027 French presidential election before Apr 18, 2027?",
-   "kalshi_price": 0.029500000000000002,
-   "kalshi_url": "https://kalshi.com/markets/kxmacronendorse27",
-   "polymarket_title": "Will David Lisnard win the 2027 French presidential election?",
-   "polymarket_price": 0.312,
-   "polymarket_url": "https://polymarket.com/event/will-david-lisnard-win-the-2027-french-presidential-election"
-  }
- ]
+ "generated_at": "2026-12-05T17:12:57.480610+00:00",
+ "matches": []
 }
