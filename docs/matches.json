@@ -1,4 +1,15 @@
 {
- "generated_at": "2026-12-05T17:12:57.480610+00:00",
- "matches": []
+ "generated_at": "2026-12-06T01:41:09.506874+00:00",
+ "matches": [
+  {
+   "similarity": 0.333,
+   "gap": 0.485,
+   "kalshi_title": "Will a new government be formed in New Zealand before Jan 15, 2027? \u2014 Before Jan 15, 2027",
+   "kalshi_price": 0.35,
+   "kalshi_url": "https://kalshi.com/markets/kxgovformnz",
+   "polymarket_title": "Next Israeli government formed by December 15, 2026?",
+   "polymarket_price": 0.835,
+   "polymarket_url": "https://polymarket.com/event/next-israeli-government-formed-by-december-15-2026"
+  }
+ ]
 }
