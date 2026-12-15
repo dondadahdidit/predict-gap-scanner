@@ -1,25 +1,45 @@
 {
- "generated_at": "2026-12-14T06:26:09.892329+00:00",
+ "generated_at": "2026-12-15T05:03:00.925418+00:00",
  "matches": [
   {
    "similarity": 0.6,
-   "gap": 0.31,
-   "kalshi_title": "Will Pete Hegseth be out as Secretary of Defense before Mar 1, 2027? \u2014 Before Mar 1, 2027",
-   "kalshi_price": 0.365,
-   "kalshi_url": "https://kalshi.com/markets/kxhegsethout",
-   "polymarket_title": "Pete Hegseth out as Secretary of Defense by December 31?",
-   "polymarket_price": 0.055,
-   "polymarket_url": "https://polymarket.com/event/pete-hegseth-out-as-secretary-of-defense-by-december-31"
+   "gap": 0.225,
+   "kalshi_title": "Will Howard Lutnick be out as Commerce Secretary before Jan 1, 2027? \u2014 Before Jan 1, 2027",
+   "kalshi_price": 0.11499999999999999,
+   "kalshi_url": "https://kalshi.com/markets/kxlutnickout",
+   "polymarket_title": "Howard Lutnick out as Secretary of Commerce by January 31, 2027?",
+   "polymarket_price": 0.34,
+   "polymarket_url": "https://polymarket.com/event/howard-lutnick-out-as-secretary-of-commerce-by-january-31-2027"
   },
   {
    "similarity": 0.6,
-   "gap": 0.065,
-   "kalshi_title": "Will Pete Hegseth be out as Secretary of Defense before Jul 1, 2027? \u2014 Before Jul 1, 2027",
-   "kalshi_price": 0.5700000000000001,
-   "kalshi_url": "https://kalshi.com/markets/kxhegsethout",
-   "polymarket_title": "Pete Hegseth out as Secretary of Defense by June 30, 2027?",
-   "polymarket_price": 0.505,
-   "polymarket_url": "https://polymarket.com/event/pete-hegseth-out-as-secretary-of-defense-by-june-30-2027"
+   "gap": 0.18,
+   "kalshi_title": "Will Howard Lutnick be out as Commerce Secretary before Feb 1, 2027? \u2014 Before Feb 1, 2027",
+   "kalshi_price": 0.315,
+   "kalshi_url": "https://kalshi.com/markets/kxlutnickout",
+   "polymarket_title": "Howard Lutnick out as Secretary of Commerce by December 31?",
+   "polymarket_price": 0.135,
+   "polymarket_url": "https://polymarket.com/event/howard-lutnick-out-as-secretary-of-commerce-by-december-31"
+  },
+  {
+   "similarity": 0.6,
+   "gap": 0.095,
+   "kalshi_title": "Will Howard Lutnick be out as Commerce Secretary before Mar 1, 2027? \u2014 Before Mar 1, 2027",
+   "kalshi_price": 0.44,
+   "kalshi_url": "https://kalshi.com/markets/kxlutnickout",
+   "polymarket_title": "Howard Lutnick out as Secretary of Commerce by March 31, 2027?",
+   "polymarket_price": 0.535,
+   "polymarket_url": "https://polymarket.com/event/howard-lutnick-out-as-secretary-of-commerce-by-march-31-2027"
+  },
+  {
+   "similarity": 0.556,
+   "gap": 0.055,
+   "kalshi_title": "Who will be the next Secretary-General of UN? \u2014 Lana Nusseibeh",
+   "kalshi_price": 0.44,
+   "kalshi_url": "https://kalshi.com/markets/kxunsec",
+   "polymarket_title": "Will Lana Nusseibeh be the next Secretary-General of the United Nations?",
+   "polymarket_price": 0.495,
+   "polymarket_url": "https://polymarket.com/event/will-lana-nusseibeh-be-the-next-secretary-general-of-the-united-nations-563"
   }
  ]
 }
