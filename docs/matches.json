@@ -1,25 +1,15 @@
 {
- "generated_at": "2026-12-16T03:44:12.501429+00:00",
+ "generated_at": "2026-12-16T15:23:02.150417+00:00",
  "matches": [
   {
-   "similarity": 0.412,
-   "gap": 0.115,
-   "kalshi_title": "Will Donald Trump make between 60 and 79 Truth Social posts the week of Dec 13, 2026? \u2014 60-79",
-   "kalshi_price": 0.20500000000000002,
-   "kalshi_url": "https://kalshi.com/markets/kxtruthsocial",
-   "polymarket_title": "Will Donald Trump post 60-79 Truth Social posts from December 11 to December 18, 2026?",
-   "polymarket_price": 0.09,
-   "polymarket_url": "https://polymarket.com/event/donald-trump-of-truth-social-posts-december-11-december-18-2026-60-79"
-  },
-  {
-   "similarity": 0.429,
-   "gap": 0.075,
-   "kalshi_title": "Will Marco Rubio visit Vietnam in 2027?",
-   "kalshi_price": 0.27,
-   "kalshi_url": "https://kalshi.com/markets/kxrubiocountries",
-   "polymarket_title": "Will Marco Rubio visit Cuba by December 31, 2027?",
-   "polymarket_price": 0.195,
-   "polymarket_url": "https://polymarket.com/event/will-marco-rubio-visit-cuba-by-december-31-2027"
+   "similarity": 0.375,
+   "gap": 0.3955,
+   "kalshi_title": "Will Jensen Huang meet Trump in person before Mar 1, 2027? \u2014 Before Mar 1, 2027",
+   "kalshi_price": 0.43000000000000005,
+   "kalshi_url": "https://kalshi.com/markets/kxtrumphuangmeet",
+   "polymarket_title": "Will Trump pardon Jensen Huang before 2027?",
+   "polymarket_price": 0.0345,
+   "polymarket_url": "https://polymarket.com/event/will-trump-pardon-jensen-huang-before-2027"
   }
  ]
 }
