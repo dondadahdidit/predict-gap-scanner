@@ -1,4 +1,45 @@
 {
- "generated_at": "2026-12-17T20:34:12.602235+00:00",
- "matches": []
+ "generated_at": "2026-12-18T05:18:53.323193+00:00",
+ "matches": [
+  {
+   "similarity": 0.6,
+   "gap": 0.365,
+   "kalshi_title": "Will Howard Lutnick be out as Commerce Secretary before Mar 1, 2027? \u2014 Before Mar 1, 2027",
+   "kalshi_price": 0.435,
+   "kalshi_url": "https://kalshi.com/markets/kxlutnickout",
+   "polymarket_title": "Howard Lutnick out as Secretary of Commerce by December 31?",
+   "polymarket_price": 0.07,
+   "polymarket_url": "https://polymarket.com/event/howard-lutnick-out-as-secretary-of-commerce-by-december-31"
+  },
+  {
+   "similarity": 0.6,
+   "gap": 0.195,
+   "kalshi_title": "Will Howard Lutnick be out as Commerce Secretary before Feb 1, 2027? \u2014 Before Feb 1, 2027",
+   "kalshi_price": 0.275,
+   "kalshi_url": "https://kalshi.com/markets/kxlutnickout",
+   "polymarket_title": "Howard Lutnick out as Secretary of Commerce by March 31, 2027?",
+   "polymarket_price": 0.47,
+   "polymarket_url": "https://polymarket.com/event/howard-lutnick-out-as-secretary-of-commerce-by-march-31-2027"
+  },
+  {
+   "similarity": 0.6,
+   "gap": 0.185,
+   "kalshi_title": "Will Howard Lutnick be out as Commerce Secretary before Jan 1, 2027? \u2014 Before Jan 1, 2027",
+   "kalshi_price": 0.060000000000000005,
+   "kalshi_url": "https://kalshi.com/markets/kxlutnickout",
+   "polymarket_title": "Howard Lutnick out as Secretary of Commerce by January 31, 2027?",
+   "polymarket_price": 0.245,
+   "polymarket_url": "https://polymarket.com/event/howard-lutnick-out-as-secretary-of-commerce-by-january-31-2027"
+  },
+  {
+   "similarity": 0.6,
+   "gap": 0.105,
+   "kalshi_title": "Will Howard Lutnick be out as Commerce Secretary before Apr 1, 2027? \u2014 Before Apr 1, 2027",
+   "kalshi_price": 0.51,
+   "kalshi_url": "https://kalshi.com/markets/kxlutnickout",
+   "polymarket_title": "Howard Lutnick out as Secretary of Commerce by February 28, 2027?",
+   "polymarket_price": 0.405,
+   "polymarket_url": "https://polymarket.com/event/howard-lutnick-out-as-secretary-of-commerce-by-february-28-2027"
+  }
+ ]
 }
