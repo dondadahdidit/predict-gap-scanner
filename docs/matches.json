@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-19T05:08:18.888490+00:00",
+ "generated_at": "2026-12-19T14:08:21.595165+00:00",
  "matches": [
   {
-   "similarity": 0.6,
-   "gap": 0.281,
-   "kalshi_title": "Will Pete Hegseth be out as Secretary of Defense before Mar 1, 2027? \u2014 Before Mar 1, 2027",
-   "kalshi_price": 0.325,
-   "kalshi_url": "https://kalshi.com/markets/kxhegsethout",
-   "polymarket_title": "Pete Hegseth out as Secretary of Defense by December 31?",
-   "polymarket_price": 0.044,
-   "polymarket_url": "https://polymarket.com/event/pete-hegseth-out-as-secretary-of-defense-by-december-31"
+   "similarity": 0.4,
+   "gap": 0.116,
+   "kalshi_title": "Will Nicol\u00e1s Maduro be the head of state of Venezuela on Dec 31, 2026?",
+   "kalshi_price": 0.9684999999999999,
+   "kalshi_url": "https://kalshi.com/markets/kxvenezuelaleader",
+   "polymarket_title": "Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
+   "polymarket_price": 0.8525,
+   "polymarket_url": "https://polymarket.com/event/will-nicols-maduro-be-the-leader-of-venezuela-end-of-2026"
   },
   {
-   "similarity": 0.6,
-   "gap": 0.055,
-   "kalshi_title": "Will Pete Hegseth be out as Secretary of Defense before Jul 1, 2027? \u2014 Before Jul 1, 2027",
-   "kalshi_price": 0.54,
-   "kalshi_url": "https://kalshi.com/markets/kxhegsethout",
-   "polymarket_title": "Pete Hegseth out as Secretary of Defense by June 30, 2027?",
-   "polymarket_price": 0.485,
-   "polymarket_url": "https://polymarket.com/event/pete-hegseth-out-as-secretary-of-defense-by-june-30-2027"
+   "similarity": 0.364,
+   "gap": 0.083,
+   "kalshi_title": "Will Marco Rubio be the head of state of Venezuela on Dec 31, 2026?",
+   "kalshi_price": 0.002,
+   "kalshi_url": "https://kalshi.com/markets/kxvenezuelaleader",
+   "polymarket_title": "Marco Rubio out as Secretary of State by January 31, 2027?",
+   "polymarket_price": 0.085,
+   "polymarket_url": "https://polymarket.com/event/marco-rubio-out-as-secretary-of-state-by-january-31-2027"
   }
  ]
 }
