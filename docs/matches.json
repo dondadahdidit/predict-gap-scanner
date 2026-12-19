@@ -1,15 +1,25 @@
 {
- "generated_at": "2026-12-18T20:31:39.979568+00:00",
+ "generated_at": "2026-12-19T05:08:18.888490+00:00",
  "matches": [
   {
-   "similarity": 0.333,
-   "gap": 0.127,
-   "kalshi_title": "Will Donald Trump visit the U.S. Capitol before Feb 1, 2027? \u2014 Before Feb 1, 2027",
-   "kalshi_price": 0.13,
-   "kalshi_url": "https://kalshi.com/markets/kxtrumpvisitcapitol",
-   "polymarket_title": "Will Donald Trump visit North Korea in 2026?",
-   "polymarket_price": 0.003,
-   "polymarket_url": "https://polymarket.com/event/will-donald-trump-visit-north-korea-in-2026"
+   "similarity": 0.6,
+   "gap": 0.281,
+   "kalshi_title": "Will Pete Hegseth be out as Secretary of Defense before Mar 1, 2027? \u2014 Before Mar 1, 2027",
+   "kalshi_price": 0.325,
+   "kalshi_url": "https://kalshi.com/markets/kxhegsethout",
+   "polymarket_title": "Pete Hegseth out as Secretary of Defense by December 31?",
+   "polymarket_price": 0.044,
+   "polymarket_url": "https://polymarket.com/event/pete-hegseth-out-as-secretary-of-defense-by-december-31"
+  },
+  {
+   "similarity": 0.6,
+   "gap": 0.055,
+   "kalshi_title": "Will Pete Hegseth be out as Secretary of Defense before Jul 1, 2027? \u2014 Before Jul 1, 2027",
+   "kalshi_price": 0.54,
+   "kalshi_url": "https://kalshi.com/markets/kxhegsethout",
+   "polymarket_title": "Pete Hegseth out as Secretary of Defense by June 30, 2027?",
+   "polymarket_price": 0.485,
+   "polymarket_url": "https://polymarket.com/event/pete-hegseth-out-as-secretary-of-defense-by-june-30-2027"
   }
  ]
 }
