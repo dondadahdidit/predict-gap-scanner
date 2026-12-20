@@ -1,45 +1,35 @@
 {
- "generated_at": "2026-12-19T23:00:52.598371+00:00",
+ "generated_at": "2026-12-20T04:57:17.852843+00:00",
  "matches": [
   {
-   "similarity": 0.6,
-   "gap": 0.2,
-   "kalshi_title": "Will Marco Rubio be out as Secretary of State before Feb 1, 2027? \u2014 Before Feb 1, 2027",
-   "kalshi_price": 0.08499999999999999,
-   "kalshi_url": "https://kalshi.com/markets/kxrubioannounceout",
-   "polymarket_title": "Marco Rubio out as Secretary of State by March 31, 2027?",
-   "polymarket_price": 0.285,
-   "polymarket_url": "https://polymarket.com/event/marco-rubio-out-as-secretary-of-state-by-march-31-2027"
+   "similarity": 0.333,
+   "gap": 0.34,
+   "kalshi_title": "Will December 20 be the day with the most transit calls through the Strait of Hormuz (12/14 - 12/20)?",
+   "kalshi_price": 0.04,
+   "kalshi_url": "https://kalshi.com/markets/kxhormuzmax",
+   "polymarket_title": "Will 24+ ships transit the Strait of Hormuz week of December 14?",
+   "polymarket_price": 0.38,
+   "polymarket_url": "https://polymarket.com/event/will-24-ships-transit-the-strait-of-hormuz-week-of-december-14"
   },
   {
-   "similarity": 0.6,
-   "gap": 0.145,
-   "kalshi_title": "Will Marco Rubio be out as Secretary of State before Apr 15, 2027? \u2014 Before Apr 15, 2027",
-   "kalshi_price": 0.3,
-   "kalshi_url": "https://kalshi.com/markets/kxrubioannounceout",
-   "polymarket_title": "Marco Rubio out as Secretary of State by February 28, 2027?",
-   "polymarket_price": 0.155,
-   "polymarket_url": "https://polymarket.com/event/marco-rubio-out-as-secretary-of-state-by-february-28-2027"
+   "similarity": 0.385,
+   "gap": 0.06,
+   "kalshi_title": "Will Pete Hegseth announce their departure as Secretary of Defense before Jul 1, 2027? \u2014 Before Jul 1, 2027",
+   "kalshi_price": 0.545,
+   "kalshi_url": "https://kalshi.com/markets/kxhegsethannounceout",
+   "polymarket_title": "Pete Hegseth out as Secretary of Defense by June 30, 2027?",
+   "polymarket_price": 0.485,
+   "polymarket_url": "https://polymarket.com/event/pete-hegseth-out-as-secretary-of-defense-by-june-30-2027"
   },
   {
-   "similarity": 0.6,
-   "gap": 0.139,
-   "kalshi_title": "Will Marco Rubio be out as Secretary of State before Mar 1, 2027? \u2014 Before Mar 1, 2027",
-   "kalshi_price": 0.155,
-   "kalshi_url": "https://kalshi.com/markets/kxrubioannounceout",
-   "polymarket_title": "Marco Rubio out as Secretary of State by December 31, 2026?",
-   "polymarket_price": 0.016,
-   "polymarket_url": "https://polymarket.com/event/marco-rubio-out-as-secretary-of-state-by-december-31-2026"
-  },
-  {
-   "similarity": 0.6,
-   "gap": 0.07,
-   "kalshi_title": "Will Marco Rubio be out as Secretary of State before Jan 1, 2027? \u2014 Before Jan 1, 2027",
-   "kalshi_price": 0.015,
-   "kalshi_url": "https://kalshi.com/markets/kxrubioannounceout",
-   "polymarket_title": "Marco Rubio out as Secretary of State by January 31, 2027?",
-   "polymarket_price": 0.085,
-   "polymarket_url": "https://polymarket.com/event/marco-rubio-out-as-secretary-of-state-by-january-31-2027"
+   "similarity": 0.455,
+   "gap": 0.049,
+   "kalshi_title": "Will Donald Trump meet (including phone calls) Kim Jong Un in Dec 2026?",
+   "kalshi_price": 0.055,
+   "kalshi_url": "https://kalshi.com/markets/kxtrumpmeetm",
+   "polymarket_title": "Will Trump meet with Kim Jong Un in 2026?",
+   "polymarket_price": 0.006,
+   "polymarket_url": "https://polymarket.com/event/will-trump-meet-with-kim-jong-un-in-2026"
   }
  ]
 }
