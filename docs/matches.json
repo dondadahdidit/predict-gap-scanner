@@ -1,4 +1,15 @@
 {
- "generated_at": "2026-12-20T23:33:39.153313+00:00",
- "matches": []
+ "generated_at": "2026-12-21T05:37:42.338576+00:00",
+ "matches": [
+  {
+   "similarity": 0.375,
+   "gap": 0.049,
+   "kalshi_title": "Will Donald Trump make at least 40 Truth Social posts on Dec 21, 2026? \u2014 40+",
+   "kalshi_price": 0.095,
+   "kalshi_url": "https://kalshi.com/markets/kxtruthsociald",
+   "polymarket_title": "Will Donald Trump post 40-59 Truth Social posts from December 18 to December 25, 2026?",
+   "polymarket_price": 0.046,
+   "polymarket_url": "https://polymarket.com/event/donald-trump-of-truth-social-posts-december-18-december-25-2026-40-59"
+  }
+ ]
 }
