@@ -1,4 +1,15 @@
 {
- "generated_at": "2026-12-21T17:55:40.863695+00:00",
- "matches": []
+ "generated_at": "2026-12-22T02:09:30.632732+00:00",
+ "matches": [
+  {
+   "similarity": 0.333,
+   "gap": 0.145,
+   "kalshi_title": "Will chip export restrictions become U.S. law before Jan 1, 2027? \u2014 Before Jan 1, 2027",
+   "kalshi_price": 0.44,
+   "kalshi_url": "https://kalshi.com/markets/kxchipexportlaw",
+   "polymarket_title": "Will Export-control chip security become law this year?",
+   "polymarket_price": 0.295,
+   "polymarket_url": "https://polymarket.com/event/will-export-control-chip-security-become-law-this-year"
+  }
+ ]
 }
